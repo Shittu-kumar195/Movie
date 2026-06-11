@@ -17,7 +17,7 @@ def is_enabled(value, default):
 SESSION = environ.get('SESSION', 'media_search')
 API_ID = int(environ.get('API_ID', '26774210'))
 API_HASH = environ.get('API_HASH', 'e1944b098aade36451f7989b554f2ca3')
-BOT_TOKEN = environ.get('BOT_TOKEN', "8593611505:AAFBjkiGw_SBcKzR6SjlXRPFmN-doh7PjAs")
+BOT_TOKEN = environ.get('BOT_TOKEN', "8593611505:AAEoQvX8zZbClhhGH0AgAJd3ozbtqBviyNc")
 
 CACHE_TIME = int(environ.get('CACHE_TIME', 300))
 USE_CAPTION_FILTER = bool(environ.get('USE_CAPTION_FILTER', True))
